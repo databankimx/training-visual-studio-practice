@@ -1,0 +1,6 @@
+# DataBank Standards Policy Configuration
+# See Custom-Dev-Developer-Guide.md for full rule documentation.
+#
+# This repository is a small C# (.NET 10) practice solution for the Using the
+# Visual Studio IDE tutorial. No paths are currently excluded from standards
+# enforcement. Add language-specific excluded_globs here if that changes.
